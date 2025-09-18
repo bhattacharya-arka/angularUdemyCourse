@@ -1,0 +1,8 @@
+<div>
+  <button (click)="onSelectUser()">
+    <img [src]="imagePath" [alt]="selectedUser.name" />
+    <!-- The src attribute is bound to the imagePath getter -->
+    <span>{{ selectedUser.name }}</span>
+    <!-- The user's name is displayed here using string interpolation -->
+  </button>
+</div>
